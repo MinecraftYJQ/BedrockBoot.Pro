@@ -1,0 +1,4 @@
+[submodule "Bedrock.Cosmos"]
+	path = Bedrock.Cosmos
+	url = https://github.com/BE-Community-Dev/Bedrock.Cosmos.git
+	branch = master

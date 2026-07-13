@@ -6,6 +6,7 @@ namespace Plugin.Pro.Base.Entry;
 public class InstanceConfig
 {
     [JsonPropertyName("isUnlock")] public bool IsUnlock { get; set; } = false;
+    [JsonPropertyName("isCosmos")] public bool IsCosmos { get; set; } = false;
 
     public static ConfigEntity<InstanceConfig> GetInstanceConfig(string path)
     {

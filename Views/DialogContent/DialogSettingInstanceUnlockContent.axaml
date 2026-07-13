@@ -4,13 +4,21 @@
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
              mc:Ignorable="d"
              x:Class="Plugin.Pro.Views.DialogContent.DialogSettingInstanceUnlockContent">
-    <StackPanel>
+    <StackPanel Spacing="8">
         <DockPanel LastChildFill="True">
-            <TextBlock Text="启用破解"
+            <TextBlock Text="启用解锁"
                        Width="120"
                        VerticalAlignment="Center"></TextBlock>
             
             <ToggleSwitch Name="IsUnlockSwitch"></ToggleSwitch>
+        </DockPanel>
+        
+        <DockPanel LastChildFill="True">
+            <TextBlock Text="启用 Cosmos"
+                       Width="120"
+                       VerticalAlignment="Center"></TextBlock>
+            
+            <ToggleSwitch Name="IsCosmosSwitch"></ToggleSwitch>
         </DockPanel>
     </StackPanel>
 </UserControl>

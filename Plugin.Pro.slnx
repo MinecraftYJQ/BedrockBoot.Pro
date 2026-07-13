@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="Bedrock.Cosmos/BedrockCosmos.Core/BedrockCosmos.Core.csproj" />
   <Project Path="Plugin.Pro.csproj" />
 </Solution>
