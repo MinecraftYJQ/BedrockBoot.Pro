@@ -1,9 +1,7 @@
 ﻿using System.Reflection;
 using Avalonia.Threading;
 using BedrockBoot.Dependence;
-using BedrockBoot.Interface;
 using BedrockBoot.Models.Global;
-using BedrockBoot.Models.Helper;
 using BedrockCosmos;
 using OnePointUI.Avalonia.Base.Entry;
 using OnePointUI.Avalonia.Base.Enum;

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../.." vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../AvaMotion" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Bedrock.Cosmos" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../CrashStackAnalyzer" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../LiteSkinViewer" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../OnePointUI.Avalonia" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../PaperConnect" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../PaperConnect/src/OnePointUI.Avalonia" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../PaperConnect/src/Round.SDK" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../PeNet" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../PreLoadCpp" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../ResourcePackConvert" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../Round.SDK" vcs="Git" />
+  </component>
+</project>

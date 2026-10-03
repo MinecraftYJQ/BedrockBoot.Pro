@@ -40,6 +40,13 @@
 
             <TextBlock Margin="20,1" Text="BedrockBoot 使用了来自 superturtlee 提供的 MCPatcher 进行游戏解锁" />
             <TextBlock Margin="20,1" Text="(https://github.com/superturtlee/MCPatcher)" />
+
+            <TextBlock Margin="5,0,0,8"
+                       FontSize="16"
+                       Text="说明" />
+            
+            <TextBlock Margin="20,1" Text="该插件仅为个人所开发，与 BedrockBoot 项目与其开发组无任何关联。" />
+            <TextBlock Margin="20,1" Text="请始终支持正版游戏，请始终考虑购买正版 Minecraft。" />
         </StackPanel>
     </ScrollViewer>
 </UserControl>
